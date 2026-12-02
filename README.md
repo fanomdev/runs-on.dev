@@ -38,6 +38,18 @@
 </p>
 
 ---
+<p align="center">
+  <img src="docs/logo.svg" alt="runs-on.dev logo" width="72">
+</p>
+
+<h2 align="center" id="use-cases">Use cases</h2>
+
+- **Claim a name** — Pick yourname.runs-on.dev in seconds through the site — no payment or approval queue.
+- **Configure records** — A claim writes one JSON file to this repository; that file is the record.
+- **Follow the guides** — Quickstart, guides and record references cover common hosting targets.
+- **Audit any claim** — The registry is a plain directory in git, so names, owners and history are readable without an API.
+
+---
 
 Claiming a name writes one file to this repository. That file is the record. It is the only
 thing that makes the name resolve, and you can read it without asking anyone.
